@@ -1,0 +1,33 @@
+{
+ "Device" : "GW2AR-18C",
+ "Files" : [
+  {
+   "Path" : "H:/Par_Tim/RGB888_Gowin/hdmi_2cums/src/dvi_tx/dvi_tx.v",
+   "Type" : "verilog"
+  },
+  {
+   "Path" : "H:/Par_Tim/RGB888_Gowin/hdmi_2cums/src/gowin_rpll/TMDS_rPLL.v",
+   "Type" : "verilog"
+  },
+  {
+   "Path" : "H:/Par_Tim/RGB888_Gowin/hdmi_2cums/src/key_led_ctrl.v",
+   "Type" : "verilog"
+  },
+  {
+   "Path" : "H:/Par_Tim/RGB888_Gowin/hdmi_2cums/src/testpattern.v",
+   "Type" : "verilog"
+  },
+  {
+   "Path" : "H:/Par_Tim/RGB888_Gowin/hdmi_2cums/src/video_top.v",
+   "Type" : "verilog"
+  }
+ ],
+ "IncludePath" : [
+
+ ],
+ "LoopLimit" : 2000,
+ "ResultFile" : "H:/Par_Tim/RGB888_Gowin/hdmi_2cums/impl/temp/rtl_parser.result",
+ "Top" : "",
+ "VerilogStd" : "verilog_2001",
+ "VhdlStd" : "vhdl_93"
+}

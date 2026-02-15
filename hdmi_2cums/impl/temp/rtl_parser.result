@@ -1,0 +1,54 @@
+[
+ {
+  "InstFile" : "H:/Par_Tim/RGB888_Gowin/hdmi_2cums/src/key_led_ctrl.v",
+  "InstLine" : 1,
+  "InstName" : "key_led_ctrl",
+  "ModuleFile" : "H:/Par_Tim/RGB888_Gowin/hdmi_2cums/src/key_led_ctrl.v",
+  "ModuleLine" : 1,
+  "ModuleName" : "key_led_ctrl"
+ },
+ {
+  "InstFile" : "H:/Par_Tim/RGB888_Gowin/hdmi_2cums/src/testpattern.v",
+  "InstLine" : 20,
+  "InstName" : "testpattern",
+  "ModuleFile" : "H:/Par_Tim/RGB888_Gowin/hdmi_2cums/src/testpattern.v",
+  "ModuleLine" : 20,
+  "ModuleName" : "testpattern"
+ },
+ {
+  "InstFile" : "H:/Par_Tim/RGB888_Gowin/hdmi_2cums/src/video_top.v",
+  "InstLine" : 2,
+  "InstName" : "video_top",
+  "ModuleFile" : "H:/Par_Tim/RGB888_Gowin/hdmi_2cums/src/video_top.v",
+  "ModuleLine" : 2,
+  "ModuleName" : "video_top",
+  "SubInsts" : [
+   {
+    "InstFile" : "H:/Par_Tim/RGB888_Gowin/hdmi_2cums/src/video_top.v",
+    "InstLine" : 61,
+    "InstName" : "u_tmds_rpll",
+    "ModuleFile" : "H:/Par_Tim/RGB888_Gowin/hdmi_2cums/src/gowin_rpll/TMDS_rPLL.v",
+    "ModuleLine" : 9,
+    "ModuleName" : "TMDS_rPLL"
+   },
+   {
+    "InstFile" : "H:/Par_Tim/RGB888_Gowin/hdmi_2cums/src/video_top.v",
+    "InstLine" : 83,
+    "InstName" : "U0_DVI_TX_Top",
+    "ModuleFile" : "H:/Par_Tim/RGB888_Gowin/hdmi_2cums/src/dvi_tx/dvi_tx.v",
+    "ModuleLine" : 1072,
+    "ModuleName" : "DVI_TX_Top",
+    "SubInsts" : [
+     {
+      "InstFile" : "H:/Par_Tim/RGB888_Gowin/hdmi_2cums/src/dvi_tx/dvi_tx.v",
+      "InstLine" : 1103,
+      "InstName" : "rgb2dvi_inst",
+      "ModuleFile" : "H:/Par_Tim/RGB888_Gowin/hdmi_2cums/src/dvi_tx/dvi_tx.v",
+      "ModuleLine" : 10,
+      "ModuleName" : "~rgb2dvi.DVI_TX_Top"
+     }
+    ]
+   }
+  ]
+ }
+]
